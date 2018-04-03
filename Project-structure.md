@@ -1,11 +1,11 @@
 ## Struktura katalogów
 Główny dokument znajduje się katalogu root naszego projektu.
 Poszczególne składowe znajdują się w katalogach wewnątrz "parts_of_documents":
-* introduction -- dodatkowe słowo wstępu, które warto było wynieść do osobnego katalogu;
-* car_drivers -- rozdziały związane z kierowcami samochodów;
-* cyclists -- rozdziały związane z rowerzystami;
-* passengers_of_public_transport -- rozdziały dotyczące pasażerów komunikacji publicznej (autobusy, tramwaje, metro);
-* pedestrians -- rozdziały dotyczące pieszych.
+* **introduction** -- dodatkowe słowo wstępu, które warto było wynieść do osobnego katalogu;
+* **car_drivers** -- rozdziały związane z kierowcami samochodów;
+* **cyclists** -- rozdziały związane z rowerzystami;
+* **passengers_of_public_transport** -- rozdziały dotyczące pasażerów komunikacji publicznej (autobusy, tramwaje, metro);
+* **pedestrians** -- rozdziały dotyczące pieszych.
 W każdym katalogu powinny być osobne pliki określające poszczególne rozdziały / sekcje dokumentu.
 Pliki powinny być sformatowane w taki sposób, aby nie zawierały w sobie nagłówka wyższego stopnia niż piąty (czyli zaczynamy od: pięciu znaków "=").
 
