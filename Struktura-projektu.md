@@ -12,8 +12,8 @@ Pliki powinny być sformatowane w taki sposób, aby nie zawierały w sobie nagł
 ## Nazwy plików
 Nazwa pliku powinna być opisowa na tyle, aby jasno wyrażała treść, którą w sobie zawiera.
 Jako wzorzec można posłużyć się plikami:
-parts_of_documents/cyclists/selected_significant_causes_of_fear.adoc
-parts_of_documents/car_drivers/alternative_solution_instead_of_waiting_for_the_train_to_pass.adoc
+* parts_of_documents/cyclists/selected_significant_causes_of_fear.adoc
+* parts_of_documents/car_drivers/alternative_solution_instead_of_waiting_for_the_train_to_pass.adoc
 
 ## Zdjęcia
 Jeśli dodajemy do dokumentu zdjęcia ściągnięte z Internetu, to zapiszmy ich URL w pliku: images/image_URLs.txt
