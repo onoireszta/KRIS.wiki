@@ -7,7 +7,7 @@
 
 * Każde zadanie w ramach user-story wykonywane jest w obrębie jego brancha (np. KRIS-7). Nie są tworzone osobne gałęzie dla zadań. Konflikty rozwiązywane są na poziomie tej gałęzi. 
 
-* Po ukończeniu user-story tworzonu jest pull request. Po rozwiązaniu ewentualnych problemów gałąź jest merge'owana do mastera, a zmiany pushowane.
+* Po ukończeniu user-story tworzony jest pull request. Po rozwiązaniu ewentualnych problemów gałąź jest merge'owana do mastera, a zmiany pushowane.
 
 [tworzenie pull request](https://help.github.com/articles/creating-a-pull-request/)
 
