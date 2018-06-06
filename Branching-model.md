@@ -3,7 +3,7 @@
 
 `$ git checkout -b KRIS-7`
 
-`$ git push origin KRIS-7`
+`$ git push -u origin KRIS-7`
 
 * Każde zadanie w ramach user-story wykonywane jest w obrębie jego brancha (np. KRIS-7). Nie są tworzone osobne gałęzie dla zadań. Konflikty rozwiązywane są na poziomie tej gałęzi. 
 
